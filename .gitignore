@@ -1,0 +1,39 @@
+# Paper Workflow Skill - .gitignore
+
+# Never commit credentials
+paper-config.sh
+*-config.sh
+.env
+.env.*
+
+# Local OS junk
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.sublime-*
+
+# Temporary / backup
+*.tmp
+*.bak
+*~
+
+# LaTeX build artifacts (if anyone tests locally)
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+*.fdb_latexmk
+
+# BibTeX exports (project-specific, not part of skill)
+references.bib
+*.bib
